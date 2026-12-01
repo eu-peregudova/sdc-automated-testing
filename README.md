@@ -21,6 +21,39 @@ Run the tests:
 npm test
 ```
 
+## Tools
+
+- **Babel**: transpiles ES modules and modern JavaScript for the test environment.
+- **Mochawesome**: generates JSON and HTML test reports.
+- **ESLint**: checks JavaScript source and test files for lint errors.
+- **c8**: collects JavaScript coverage and enforces coverage thresholds.
+- **Husky**: manages Git hooks, including the pre-commit hook.
+
+## npm scripts
+
+| Script | Description |
+| --- | --- |
+| `npm run dev` | Starts the Vite development server. |
+| `npm run build` | Creates a production build. |
+| `npm run preview` | Serves the production build locally for preview. |
+| `npm test` | Runs the Mocha test suite and creates a Mochawesome report. |
+| `npm run lint` | Runs ESLint across the project. |
+| `npm run lint:fix` | Runs ESLint and automatically fixes supported issues. |
+| `npm run coverage` | Runs the Mocha suite and reports c8 coverage. |
+| `npm run coverage:check` | Checks that lines, functions, and branches remain at or above 80%. |
+| `npm run prepare` | Installs Husky Git hooks. |
+
+## Coverage
+
+The c8 coverage threshold is 80% for statements, branches, functions, and lines. The latest `npm run coverage` run produced:
+
+| Metric | Coverage |
+| --- | ---: |
+| Statements | 100% |
+| Branches | 100% |
+| Functions | 100% |
+| Lines | 100% |
+
 ## Function description
 
 ### Input parameters
